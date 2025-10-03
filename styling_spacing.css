@@ -1,0 +1,21 @@
+.my-box{
+    background-color: beige;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-right: 100px;
+    margin-left: 100px;
+
+    padding: 20px;
+    width: 900px;
+    height: 300px
+}
+
+#main-heading{
+    color: red;
+}
+
+.my-box h2{
+    color:azure;
+    margin-top: 0;
+    margin-bottom: 30px;
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>youtube search</title>
+</head>
+<body>
+    <form action="https://www.youtube.com/results?" method="GET">
+        <label for="search_query">Search</label><br>
+        <input name ="search_query" type="text" id="search_query" placeholder="Search"><br>
+        <!--Missed the name in the first try as a result the input was not searched-->
+        <label for="sp">Search Parameter:</label><br>
+        <!--For should match id of the inputs-->
+        <select name="sp" id="sp">
+            <option value="CAI=">Upload Date</option>
+            <option value="CAM=">View Count</option>
+        </select><br>
+        <input type="submit" value="search">
+    </form>
+</body>
+</html>
+<!--If "for" attribute of label and "id" of the input must be the same what are other attributes used for.-->
+<!--How so you use select ?? with label basically how should i get input/choice from the user and do something ??-->
+<!--for -->

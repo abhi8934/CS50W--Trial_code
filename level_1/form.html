@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="https://www.google.com/search" method="GET">
+        <label for="search">Search</label><br>
+        <!--The for attribute links the <label> to a 
+            specific <input> by matching 
+            the input’s id-->
+        <input type="text" id="search" name="q" placeholder="Enter your item"><br>
+        <!--The name attribute gives the input a name, means the user’s input 
+        is sent as q=whatever-they-typed-->
+        <input type="submit" value="Search">
+        <!--type="submit" is critical because it defines the button’s behavior-->
+        <!--value="Search" sets the button’s text, so users see “Search” on the button-->
+        <!--V/s <button> Button is used for more complicted cases like:-->
+        <!--<button type="submit"><strong>Search</strong> Now</button>-->
+        <!--<button type="submit">Search <img src="magnifier.png"></button-->
+    </form>
+    <a href="joke.html">Page 2</a>
+</body>
+</html>
